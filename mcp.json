@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "zhixing-b2b-studio": {
+      "type": "streamableHttp",
+      "url": "https://api.chupian.cloud/b2b/mcp",
+      "headers": {
+        "Authorization": "Bearer ${ZHIXING_B2B_TOKEN}"
+      }
+    }
+  }
+}
